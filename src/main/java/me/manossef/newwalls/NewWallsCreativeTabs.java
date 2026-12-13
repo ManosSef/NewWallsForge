@@ -75,9 +75,6 @@ public class NewWallsCreativeTabs {
                 b.accept(NewWallsItems.QUARTZ_BRICK_FENCE.get());
                 b.accept(NewWallsItems.QUARTZ_BRICK_FENCE_GATE.get());
                 b.accept(NewWallsItems.SMOOTH_QUARTZ_WALL.get());
-                b.accept(NewWallsItems.CALCITE_STAIRS.get());
-                b.accept(NewWallsItems.CALCITE_SLAB.get());
-                b.accept(NewWallsItems.CALCITE_WALL.get());
                 b.accept(NewWallsItems.DRIPSTONE_STAIRS.get());
                 b.accept(NewWallsItems.DRIPSTONE_SLAB.get());
                 b.accept(NewWallsItems.DRIPSTONE_WALL.get());
