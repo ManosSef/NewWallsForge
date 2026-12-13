@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:prismarine_brick_wall"
-        ]
+        "recipe": "newwalls:prismarine_brick_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

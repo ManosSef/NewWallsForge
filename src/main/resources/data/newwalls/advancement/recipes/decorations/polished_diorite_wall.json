@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:polished_diorite_wall"
-        ]
+        "recipe": "newwalls:polished_diorite_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

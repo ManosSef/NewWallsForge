@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:polished_blackstone_slab_from_blackstone_stairs_stonecutting"
-        ]
+        "recipe": "newwalls:polished_blackstone_slab_from_blackstone_stairs_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

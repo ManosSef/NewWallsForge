@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:purpur_wall"
-        ]
+        "recipe": "newwalls:purpur_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:cobbled_deepslate_slab_from_cobbled_deepslate_stairs_stonecutting"
-        ]
+        "recipe": "newwalls:cobbled_deepslate_slab_from_cobbled_deepslate_stairs_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

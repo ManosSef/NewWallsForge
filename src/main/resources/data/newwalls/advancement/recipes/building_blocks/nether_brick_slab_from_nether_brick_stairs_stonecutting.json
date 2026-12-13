@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:nether_brick_slab_from_nether_brick_stairs_stonecutting"
-        ]
+        "recipe": "newwalls:nether_brick_slab_from_nether_brick_stairs_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

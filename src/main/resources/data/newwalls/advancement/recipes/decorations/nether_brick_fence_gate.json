@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:nether_brick_fence_gate"
-        ]
+        "recipe": "newwalls:nether_brick_fence_gate"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

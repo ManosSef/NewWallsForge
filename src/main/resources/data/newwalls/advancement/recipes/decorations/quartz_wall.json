@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:quartz_wall"
-        ]
+        "recipe": "newwalls:quartz_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

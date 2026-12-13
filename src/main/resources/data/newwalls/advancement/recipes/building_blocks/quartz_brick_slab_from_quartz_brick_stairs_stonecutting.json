@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:quartz_brick_slab_from_quartz_brick_stairs_stonecutting"
-        ]
+        "recipe": "newwalls:quartz_brick_slab_from_quartz_brick_stairs_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

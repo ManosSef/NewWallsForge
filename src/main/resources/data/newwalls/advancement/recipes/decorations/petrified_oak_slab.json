@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:petrified_oak_slab"
-        ]
+        "recipe": "newwalls:petrified_oak_slab"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:purpur_slab_from_purpur_stairs_stonecutting"
-        ]
+        "recipe": "newwalls:purpur_slab_from_purpur_stairs_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

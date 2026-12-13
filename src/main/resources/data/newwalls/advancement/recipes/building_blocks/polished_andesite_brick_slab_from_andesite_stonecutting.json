@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:polished_andesite_brick_slab_from_andesite_stonecutting"
-        ]
+        "recipe": "newwalls:polished_andesite_brick_slab_from_andesite_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

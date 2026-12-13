@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:prismarine_slab_from_prismarine_stairs_stonecutting"
-        ]
+        "recipe": "newwalls:prismarine_slab_from_prismarine_stairs_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

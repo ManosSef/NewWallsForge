@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:polished_tuff_slab_from_legacy_tuff_stairs_stonecutting"
-        ]
+        "recipe": "newwalls:polished_tuff_slab_from_legacy_tuff_stairs_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

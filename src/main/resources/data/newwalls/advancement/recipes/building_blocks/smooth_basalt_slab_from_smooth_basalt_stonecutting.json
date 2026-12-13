@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:smooth_basalt_slab_from_smooth_basalt_stonecutting"
-        ]
+        "recipe": "newwalls:smooth_basalt_slab_from_smooth_basalt_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

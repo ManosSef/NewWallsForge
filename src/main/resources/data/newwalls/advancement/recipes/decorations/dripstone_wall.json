@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:dripstone_wall"
-        ]
+        "recipe": "newwalls:dripstone_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

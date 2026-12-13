@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:polished_granite_brick_slab"
-        ]
+        "recipe": "newwalls:polished_granite_brick_slab"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

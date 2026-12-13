@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:waxed_oxidized_cut_copper_slab_from_waxed_oxidized_cut_copper_stairs_stonecutting"
-        ]
+        "recipe": "newwalls:waxed_oxidized_cut_copper_slab_from_waxed_oxidized_cut_copper_stairs_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

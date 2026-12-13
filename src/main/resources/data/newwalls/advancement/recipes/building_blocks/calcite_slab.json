@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:calcite_slab"
-        ]
+        "recipe": "newwalls:calcite_slab"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

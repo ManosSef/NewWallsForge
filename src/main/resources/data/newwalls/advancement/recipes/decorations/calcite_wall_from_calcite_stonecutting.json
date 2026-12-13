@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:calcite_wall_from_calcite_stonecutting"
-        ]
+        "recipe": "newwalls:calcite_wall_from_calcite_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

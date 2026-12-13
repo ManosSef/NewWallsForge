@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:end_stone_stairs"
-        ]
+        "recipe": "newwalls:end_stone_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:cracked_deepslate_brick_stairs_from_cracked_deepslate_bricks_stonecutting"
-        ]
+        "recipe": "newwalls:cracked_deepslate_brick_stairs_from_cracked_deepslate_bricks_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

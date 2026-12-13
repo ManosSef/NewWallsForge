@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:granite_slab_from_granite_stairs_stonecutting"
-        ]
+        "recipe": "newwalls:granite_slab_from_granite_stairs_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

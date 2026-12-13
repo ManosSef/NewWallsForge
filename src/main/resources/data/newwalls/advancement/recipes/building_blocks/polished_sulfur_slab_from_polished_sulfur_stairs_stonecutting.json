@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:polished_sulfur_slab_from_polished_sulfur_stairs_stonecutting"
-        ]
+        "recipe": "newwalls:polished_sulfur_slab_from_polished_sulfur_stairs_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

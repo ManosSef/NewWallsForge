@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:cracked_nether_brick_stairs"
-        ]
+        "recipe": "newwalls:cracked_nether_brick_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

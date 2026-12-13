@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:smooth_stone_stairs"
-        ]
+        "recipe": "newwalls:smooth_stone_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

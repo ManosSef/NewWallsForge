@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:polished_cinnabar_slab_from_polished_cinnabar_stairs_stonecutting"
-        ]
+        "recipe": "newwalls:polished_cinnabar_slab_from_polished_cinnabar_stairs_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

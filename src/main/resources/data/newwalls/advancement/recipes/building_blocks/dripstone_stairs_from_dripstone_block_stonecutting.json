@@ -13,9 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": [
-          "newwalls:dripstone_stairs_from_dripstone_block_stonecutting"
-        ]
+        "recipe": "newwalls:dripstone_stairs_from_dripstone_block_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
